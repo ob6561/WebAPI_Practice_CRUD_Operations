@@ -1,0 +1,6 @@
+@WebAPI_Practice_HostAddress = http://localhost:5211
+
+GET {{WebAPI_Practice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
